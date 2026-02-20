@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="password-container">
+      <h2>Random Password Generator</h2>
+      <div class="input-container">
+        <input
+          class="input"
+          type="text"
+          id="input"
+          placeholder="create password"
+          readonly
+        />
+        <i class="fa-regular fa-copy fa-lg"></i>
+      </div>
+      <label for="slider">
+        Password Length: <span id="length-value">16</span></label
+      >
+      <input type="range" min="8" max="32" value="16" class="slider" />
+      <button class="btn">Generate</button>
+    </div>
+    <div class="alert-container">
+      <p>Password copied to clipboard!</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
